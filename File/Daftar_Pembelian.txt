@@ -1,0 +1,2 @@
+{Arsy,[Ramen Smoke Beef,Collagen,1,30000.0],[Ramen Chicken Hayinan,Miso,1,30000.0],[Matcha,Ice,1,15000.0]}
+{Claresta,[Ramen Smoke Beef,Collagen,1,30000.0],[Ramen Chicken Hayinan,Miso,1,30000.0]}
